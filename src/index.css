@@ -1,0 +1,66 @@
+/* design-tokens.css -- auto-generated from Stitch HTML */
+@import url('../stitch/design-tokens.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-headline: Inter, sans-serif;
+  --font-body: Inter, sans-serif;
+  --font-label: Inter, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-on-surface);
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-surface-container);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-outline);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-on-surface-variant);
+}
+
+/* Focus visible styles */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Light theme overrides */
+[data-theme="light"] {
+  --color-background: #fdf8ff;
+  --color-on-surface: #1b1140;
+  --color-on-background: #1b1140;
+  --color-surface: #fdf8ff;
+  --color-surface-container: #f0e6ff;
+  --color-surface-container-low: #e9e1ff;
+  --color-surface-container-high: #dac9ff;
+  --color-surface-container-highest: #ceb9ff;
+  --color-surface-variant: #e9e1ff;
+  --color-outline: #78709b;
+  --color-outline-variant: #aea5d4;
+}
