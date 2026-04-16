@@ -1,0 +1,1679 @@
+{
+  "generatedAt": "2026-04-16T22:46:02.309Z",
+  "screenCount": 7,
+  "screens": {
+    "1da94dd197a747d69e12844724d9a431": {
+      "screenId": "1da94dd197a747d69e12844724d9a431",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-6",
+            "py-4",
+            "sticky",
+            "top-0",
+            "z-50",
+            "bg-[#0f072e]"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "main",
+          "layout": "block",
+          "classes": [
+            "max-w-3xl",
+            "mx-auto",
+            "px-4",
+            "mt-6"
+          ],
+          "childCount": 19
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "bottom-0",
+            "w-full",
+            "z-50",
+            "flex",
+            "justify-around",
+            "items-center",
+            "px-4",
+            "pb-6",
+            "pt-2"
+          ],
+          "childCount": 0
+        }
+      ],
+      "buttons": [
+        {
+          "label": "filter_list",
+          "classes": [
+            "text-[#6366F1]",
+            "hover:bg-[#271c53]",
+            "transition-colors",
+            "duration-200",
+            "p-2",
+            "rounded-full",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary"
+          ],
+          "icon": "filter_list",
+          "action": "click-action"
+        },
+        {
+          "label": "dark_mode",
+          "classes": [
+            "text-[#6366F1]",
+            "hover:bg-[#271c53]",
+            "transition-colors",
+            "duration-200",
+            "p-2",
+            "rounded-full",
+            "focus:outline-none",
+            "focus:ring-2",
+            "focus:ring-primary"
+          ],
+          "icon": "dark_mode",
+          "action": "click-action"
+        },
+        {
+          "label": "list_alt\nTümü",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "hover:text-[#6366F1]",
+            "transition-colors"
+          ],
+          "icon": "list_alt",
+          "action": "click-action"
+        },
+        {
+          "label": "shopping_cart\nMarket",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "bg-[#271c53]",
+            "text-[#6366F1]",
+            "rounded-2xl",
+            "p-3",
+            "scale-110"
+          ],
+          "icon": "shopping_cart",
+          "action": "click-action"
+        },
+        {
+          "label": "checkroom\nGiyim",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "hover:text-[#6366F1]",
+            "transition-colors"
+          ],
+          "icon": "checkroom",
+          "action": "click-action"
+        },
+        {
+          "label": "devices\nElektronik",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "hover:text-[#6366F1]",
+            "transition-colors"
+          ],
+          "icon": "devices",
+          "action": "click-action"
+        },
+        {
+          "label": "filter_list",
+          "classes": [],
+          "icon": "filter_list",
+          "action": "click-action"
+        },
+        {
+          "label": "dark_mode",
+          "classes": [],
+          "icon": "dark_mode",
+          "action": "click-action"
+        },
+        {
+          "label": "info",
+          "classes": [],
+          "icon": "info",
+          "action": "click-action",
+          "expectedRoute": "/about",
+          "routeInferred": true
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "filter_list",
+        "dark_mode",
+        "check",
+        "info",
+        "list_alt",
+        "shopping_cart",
+        "checkroom",
+        "devices"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-container": "#63054a",
+        "background": "#0f072e",
+        "primary-dim": "#6063ee",
+        "secondary-fixed-dim": "#ceb9ff",
+        "secondary-fixed": "#dac9ff",
+        "on-secondary-fixed": "#40009b",
+        "primary": "#a3a6ff",
+        "primary-fixed": "#9396ff",
+        "on-primary-container": "#0a0081",
+        "on-secondary-fixed-variant": "#5f28c8",
+        "error-dim": "#d73357",
+        "on-tertiary-fixed": "#3b002b",
+        "primary-container": "#9396ff",
+        "on-surface": "#e9e1ff",
+        "primary-fixed-dim": "#8387ff",
+        "inverse-primary": "#494bd7",
+        "inverse-surface": "#fdf8ff",
+        "tertiary-fixed-dim": "#ef81c4",
+        "inverse-on-surface": "#574f79",
+        "on-background": "#e9e1ff",
+        "secondary-container": "#5516be",
+        "on-tertiary": "#701455",
+        "on-primary-fixed": "#000000",
+        "error-container": "#a70138",
+        "tertiary-fixed": "#ff8ed2",
+        "tertiary": "#ffa5d9",
+        "on-surface-variant": "#aea5d4",
+        "outline-variant": "#4a426b",
+        "surface-container-high": "#211749",
+        "error": "#ff6e84",
+        "on-tertiary-fixed-variant": "#6e1354",
+        "secondary": "#ac8aff",
+        "on-primary": "#0f00a4",
+        "surface-tint": "#a3a6ff",
+        "outline": "#78709b",
+        "surface": "#0f072e",
+        "on-primary-fixed-variant": "#0e009d",
+        "surface-variant": "#271c53",
+        "tertiary-dim": "#ef81c4",
+        "surface-container-highest": "#271c53",
+        "secondary-dim": "#8455ef",
+        "on-secondary-container": "#d9c8ff",
+        "surface-bright": "#2e225d",
+        "surface-container": "#1b1140",
+        "tertiary-container": "#ff8ed2",
+        "surface-container-lowest": "#000000",
+        "on-error-container": "#ffb2b9",
+        "surface-container-low": "#140b36",
+        "surface-dim": "#0f072e",
+        "on-error": "#490013",
+        "on-secondary": "#280067",
+        "success": "#34d399",
+        "on-success": "#064e3b"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col"
+      },
+      "tabBar": [
+        {
+          "label": "Tümü",
+          "icon": "list_alt",
+          "active": false
+        },
+        {
+          "label": "Market",
+          "icon": "shopping_cart",
+          "active": false
+        },
+        {
+          "label": "Giyim",
+          "icon": "checkroom",
+          "active": false
+        },
+        {
+          "label": "Elektronik",
+          "icon": "devices",
+          "active": false
+        }
+      ],
+      "title": "Tamamlanmış Öğeler"
+    },
+    "5a2d5281164f445891f2d4af57ea02ae": {
+      "screenId": "5a2d5281164f445891f2d4af57ea02ae",
+      "materialSymbolsRequired": false,
+      "sections": [
+        {
+          "tag": "main",
+          "layout": "block",
+          "classes": [
+            "w-full",
+            "max-w-md",
+            "px-6",
+            "z-10"
+          ],
+          "childCount": 6
+        }
+      ],
+      "buttons": [
+        {
+          "label": "refresh\n                    \n\n                        Tekrar Dene",
+          "classes": [
+            "w-full",
+            "group",
+            "relative",
+            "overflow-hidden",
+            "rounded-lg",
+            "bg-gradient-to-br",
+            "from-primary-dim",
+            "to-primary",
+            "px-6",
+            "py-4",
+            "transition-all",
+            "hover:scale-[1.02]",
+            "active:scale-[0.98]"
+          ],
+          "icon": null,
+          "action": "click-action"
+        },
+        {
+          "label": "Ana Sayfaya Dön",
+          "classes": [
+            "mt-4",
+            "px-6",
+            "py-3",
+            "rounded-lg",
+            "text-primary",
+            "font-medium",
+            "hover:bg-surface-container-highest",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-container": "#63054a",
+        "background": "#0f072e",
+        "primary-dim": "#6063ee",
+        "secondary-fixed-dim": "#ceb9ff",
+        "secondary-fixed": "#dac9ff",
+        "on-secondary-fixed": "#40009b",
+        "primary": "#a3a6ff",
+        "primary-fixed": "#9396ff",
+        "on-primary-container": "#0a0081",
+        "on-secondary-fixed-variant": "#5f28c8",
+        "error-dim": "#d73357",
+        "on-tertiary-fixed": "#3b002b",
+        "primary-container": "#9396ff",
+        "on-surface": "#e9e1ff",
+        "primary-fixed-dim": "#8387ff",
+        "inverse-primary": "#494bd7",
+        "inverse-surface": "#fdf8ff",
+        "tertiary-fixed-dim": "#ef81c4",
+        "inverse-on-surface": "#574f79",
+        "on-background": "#e9e1ff",
+        "secondary-container": "#5516be",
+        "on-tertiary": "#701455",
+        "on-primary-fixed": "#000000",
+        "error-container": "#a70138",
+        "tertiary-fixed": "#ff8ed2",
+        "tertiary": "#ffa5d9",
+        "on-surface-variant": "#aea5d4",
+        "outline-variant": "#4a426b",
+        "surface-container-high": "#211749",
+        "error": "#ff6e84",
+        "on-tertiary-fixed-variant": "#6e1354",
+        "secondary": "#ac8aff",
+        "on-primary": "#0f00a4",
+        "surface-tint": "#a3a6ff",
+        "outline": "#78709b",
+        "surface": "#0f072e",
+        "on-primary-fixed-variant": "#0e009d",
+        "surface-variant": "#271c53",
+        "tertiary-dim": "#ef81c4",
+        "surface-container-highest": "#271c53",
+        "secondary-dim": "#8455ef",
+        "on-secondary-container": "#d9c8ff",
+        "surface-bright": "#2e225d",
+        "surface-container": "#1b1140",
+        "tertiary-container": "#ff8ed2",
+        "surface-container-lowest": "#000000",
+        "on-error-container": "#ffb2b9",
+        "surface-container-low": "#140b36",
+        "surface-dim": "#0f072e",
+        "on-error": "#490013",
+        "on-secondary": "#280067",
+        "success": "#34d399",
+        "on-success": "#064e3b"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col",
+        "gap": "2"
+      },
+      "tabBar": [],
+      "title": "Hata Durumu"
+    },
+    "5be506adb7c14f9082661af50d43a07a": {
+      "screenId": "5be506adb7c14f9082661af50d43a07a",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-6",
+            "py-4",
+            "sticky",
+            "top-0",
+            "z-50",
+            "bg-opacity-80"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "main",
+          "layout": "block",
+          "classes": [
+            "px-6",
+            "pt-6",
+            "max-w-3xl",
+            "mx-auto",
+            "space-y-8"
+          ],
+          "childCount": 32
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "bottom-0",
+            "w-full",
+            "z-50",
+            "flex",
+            "justify-around",
+            "items-center",
+            "px-4",
+            "pb-6",
+            "pt-2"
+          ],
+          "childCount": 0
+        }
+      ],
+      "buttons": [
+        {
+          "label": "filter_list",
+          "classes": [
+            "hover:text-[#a5b4fc]/60",
+            "transition-colors",
+            "focus:outline-none"
+          ],
+          "icon": "filter_list",
+          "action": "click-action"
+        },
+        {
+          "label": "dark_mode",
+          "classes": [
+            "hover:text-[#a5b4fc]/60",
+            "transition-colors",
+            "focus:outline-none"
+          ],
+          "icon": "dark_mode",
+          "action": "click-action"
+        },
+        {
+          "label": "add\n                        Ekle",
+          "classes": [
+            "bg-gradient-to-br",
+            "from-primary-dim",
+            "to-primary",
+            "text-on-primary",
+            "font-medium",
+            "py-3",
+            "px-8",
+            "rounded-lg",
+            "shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]",
+            "hover:brightness-110",
+            "transition-all",
+            "focus:outline-none",
+            "flex",
+            "items-center",
+            "gap-2"
+          ],
+          "icon": "add",
+          "action": "create"
+        },
+        {
+          "label": "receipt_long",
+          "classes": [
+            "bg-surface-container-highest",
+            "text-primary",
+            "hover:text-primary-dim",
+            "p-4",
+            "rounded-full",
+            "transition-colors"
+          ],
+          "icon": "receipt_long",
+          "action": "click-action"
+        },
+        {
+          "label": "list_alt\nTümü",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "bg-[#271c53]",
+            "text-[#6366F1]",
+            "rounded-2xl",
+            "p-3",
+            "font-['Inter']",
+            "text-[10px]",
+            "font-medium",
+            "hover:text-[#6366F1]",
+            "focus:outline-none"
+          ],
+          "icon": "list_alt",
+          "action": "click-action"
+        },
+        {
+          "label": "shopping_cart\nMarket",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "font-['Inter']",
+            "text-[10px]",
+            "font-medium",
+            "hover:text-[#6366F1]",
+            "focus:outline-none"
+          ],
+          "icon": "shopping_cart",
+          "action": "click-action"
+        },
+        {
+          "label": "checkroom\nGiyim",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "font-['Inter']",
+            "text-[10px]",
+            "font-medium",
+            "hover:text-[#6366F1]",
+            "focus:outline-none"
+          ],
+          "icon": "checkroom",
+          "action": "click-action"
+        },
+        {
+          "label": "devices\nElektronik",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "font-['Inter']",
+            "text-[10px]",
+            "font-medium",
+            "hover:text-[#6366F1]",
+            "focus:outline-none"
+          ],
+          "icon": "devices",
+          "action": "click-action"
+        },
+        {
+          "label": "add",
+          "classes": [
+            "fixed",
+            "bottom-28",
+            "right-6",
+            "w-14",
+            "h-14",
+            "bg-gradient-to-br",
+            "from-secondary",
+            "to-secondary-dim",
+            "text-on-primary",
+            "rounded-full",
+            "shadow-[0_20px_40px_rgba(0,0,0,0.4)]",
+            "flex",
+            "items-center",
+            "justify-center",
+            "hover:scale-105",
+            "transition-transform",
+            "z-40",
+            "focus:outline-none",
+            "backdrop-blur-md"
+          ],
+          "icon": "add",
+          "action": "create"
+        },
+        {
+          "label": "filter_list",
+          "classes": [],
+          "icon": "filter_list",
+          "action": "click-action"
+        },
+        {
+          "label": "dark_mode",
+          "classes": [],
+          "icon": "dark_mode",
+          "action": "click-action"
+        },
+        {
+          "label": "arrow_drop_down",
+          "classes": [],
+          "icon": "arrow_drop_down",
+          "action": "click-action"
+        },
+        {
+          "label": "add",
+          "classes": [],
+          "icon": "add",
+          "action": "click-action"
+        }
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Örn: Süt",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-lowest",
+            "text-on-surface",
+            "rounded-lg",
+            "px-4",
+            "py-3",
+            "border-none",
+            "focus:ring-2",
+            "focus:ring-secondary/40",
+            "focus:outline-none",
+            "transition-shadow",
+            "placeholder-on-surface-variant/50"
+          ]
+        },
+        {
+          "type": "select",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-lowest",
+            "text-on-surface",
+            "rounded-lg",
+            "px-4",
+            "py-3",
+            "border-none",
+            "focus:ring-2",
+            "focus:ring-secondary/40",
+            "focus:outline-none",
+            "transition-shadow",
+            "appearance-none"
+          ]
+        },
+        {
+          "type": "number",
+          "placeholder": "1",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-lowest",
+            "text-on-surface",
+            "rounded-lg",
+            "px-4",
+            "py-3",
+            "border-none",
+            "focus:ring-2",
+            "focus:ring-secondary/40",
+            "focus:outline-none",
+            "transition-shadow",
+            "placeholder-on-surface-variant/50"
+          ]
+        },
+        {
+          "type": "number",
+          "placeholder": "0.00",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-lowest",
+            "text-on-surface",
+            "rounded-lg",
+            "px-4",
+            "py-3",
+            "border-none",
+            "focus:ring-2",
+            "focus:ring-secondary/40",
+            "focus:outline-none",
+            "transition-shadow",
+            "placeholder-on-surface-variant/50"
+          ]
+        }
+      ],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "filter_list",
+        "dark_mode",
+        "add_circle",
+        "arrow_drop_down",
+        "add",
+        "local_cafe",
+        "bakery_dining",
+        "checkroom",
+        "receipt_long",
+        "list_alt",
+        "shopping_cart",
+        "devices"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-container": "#63054a",
+        "background": "#0f072e",
+        "primary-dim": "#6063ee",
+        "secondary-fixed-dim": "#ceb9ff",
+        "secondary-fixed": "#dac9ff",
+        "on-secondary-fixed": "#40009b",
+        "primary": "#a3a6ff",
+        "primary-fixed": "#9396ff",
+        "on-primary-container": "#0a0081",
+        "on-secondary-fixed-variant": "#5f28c8",
+        "error-dim": "#d73357",
+        "on-tertiary-fixed": "#3b002b",
+        "primary-container": "#9396ff",
+        "on-surface": "#e9e1ff",
+        "primary-fixed-dim": "#8387ff",
+        "inverse-primary": "#494bd7",
+        "inverse-surface": "#fdf8ff",
+        "tertiary-fixed-dim": "#ef81c4",
+        "inverse-on-surface": "#574f79",
+        "on-background": "#e9e1ff",
+        "secondary-container": "#5516be",
+        "on-tertiary": "#701455",
+        "on-primary-fixed": "#000000",
+        "error-container": "#a70138",
+        "tertiary-fixed": "#ff8ed2",
+        "tertiary": "#ffa5d9",
+        "on-surface-variant": "#aea5d4",
+        "outline-variant": "#4a426b",
+        "surface-container-high": "#211749",
+        "error": "#ff6e84",
+        "on-tertiary-fixed-variant": "#6e1354",
+        "secondary": "#ac8aff",
+        "on-primary": "#0f00a4",
+        "surface-tint": "#a3a6ff",
+        "outline": "#78709b",
+        "surface": "#0f072e",
+        "on-primary-fixed-variant": "#0e009d",
+        "surface-variant": "#271c53",
+        "tertiary-dim": "#ef81c4",
+        "surface-container-highest": "#271c53",
+        "secondary-dim": "#8455ef",
+        "on-secondary-container": "#d9c8ff",
+        "surface-bright": "#2e225d",
+        "surface-container": "#1b1140",
+        "tertiary-container": "#ff8ed2",
+        "surface-container-lowest": "#000000",
+        "on-error-container": "#ffb2b9",
+        "surface-container-low": "#140b36",
+        "surface-dim": "#0f072e",
+        "on-error": "#490013",
+        "on-secondary": "#280067",
+        "success": "#34d399",
+        "on-success": "#064e3b"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "4"
+      },
+      "tabBar": [
+        {
+          "label": "Tümü",
+          "icon": "list_alt",
+          "active": false
+        },
+        {
+          "label": "Market",
+          "icon": "shopping_cart",
+          "active": false
+        },
+        {
+          "label": "Giyim",
+          "icon": "checkroom",
+          "active": false
+        },
+        {
+          "label": "Elektronik",
+          "icon": "devices",
+          "active": false
+        }
+      ],
+      "title": "Ana Sayfa (Alışveriş Listesi)"
+    },
+    "95d396f5df104df08a0a8fde373fe140": {
+      "screenId": "95d396f5df104df08a0a8fde373fe140",
+      "materialSymbolsRequired": true,
+      "sections": [],
+      "buttons": [
+        {
+          "label": "close",
+          "classes": [
+            "flex-shrink-0",
+            "text-on-surface-variant",
+            "hover:text-on-surface",
+            "transition-colors",
+            "p-1"
+          ],
+          "icon": "close",
+          "action": "dismiss"
+        },
+        {
+          "label": "close",
+          "classes": [],
+          "icon": "close",
+          "action": "click-action"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "check_circle",
+        "close"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-container": "#63054a",
+        "background": "#0f072e",
+        "primary-dim": "#6063ee",
+        "secondary-fixed-dim": "#ceb9ff",
+        "secondary-fixed": "#dac9ff",
+        "on-secondary-fixed": "#40009b",
+        "primary": "#a3a6ff",
+        "primary-fixed": "#9396ff",
+        "on-primary-container": "#0a0081",
+        "on-secondary-fixed-variant": "#5f28c8",
+        "error-dim": "#d73357",
+        "on-tertiary-fixed": "#3b002b",
+        "primary-container": "#9396ff",
+        "on-surface": "#e9e1ff",
+        "primary-fixed-dim": "#8387ff",
+        "inverse-primary": "#494bd7",
+        "inverse-surface": "#fdf8ff",
+        "tertiary-fixed-dim": "#ef81c4",
+        "inverse-on-surface": "#574f79",
+        "on-background": "#e9e1ff",
+        "secondary-container": "#5516be",
+        "on-tertiary": "#701455",
+        "on-primary-fixed": "#000000",
+        "error-container": "#a70138",
+        "tertiary-fixed": "#ff8ed2",
+        "tertiary": "#ffa5d9",
+        "on-surface-variant": "#aea5d4",
+        "outline-variant": "#4a426b",
+        "surface-container-high": "#211749",
+        "error": "#ff6e84",
+        "on-tertiary-fixed-variant": "#6e1354",
+        "secondary": "#ac8aff",
+        "on-primary": "#0f00a4",
+        "surface-tint": "#a3a6ff",
+        "outline": "#78709b",
+        "surface": "#0f072e",
+        "on-primary-fixed-variant": "#0e009d",
+        "surface-variant": "#271c53",
+        "tertiary-dim": "#ef81c4",
+        "surface-container-highest": "#271c53",
+        "secondary-dim": "#8455ef",
+        "on-secondary-container": "#d9c8ff",
+        "surface-bright": "#2e225d",
+        "surface-container": "#1b1140",
+        "tertiary-container": "#ff8ed2",
+        "surface-container-lowest": "#000000",
+        "on-error-container": "#ffb2b9",
+        "surface-container-low": "#140b36",
+        "surface-dim": "#0f072e",
+        "on-error": "#490013",
+        "on-secondary": "#280067",
+        "success": "#34d399",
+        "on-success": "#064e3b"
+      },
+      "fonts": [
+        "Inter",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "flexDirection": "col",
+        "gap": "4"
+      },
+      "tabBar": [],
+      "title": "Geri Bildirim (Toast)"
+    },
+    "9a419be293724b1b8dcfca03ed178660": {
+      "screenId": "9a419be293724b1b8dcfca03ed178660",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-6",
+            "py-4",
+            "sticky",
+            "top-0",
+            "z-50",
+            "bg-opacity-80"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex-grow",
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "px-6",
+            "text-center"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "bottom-0",
+            "w-full",
+            "z-50",
+            "flex",
+            "justify-around",
+            "items-center",
+            "px-4",
+            "pb-6",
+            "pt-2"
+          ],
+          "childCount": 0
+        }
+      ],
+      "buttons": [
+        {
+          "label": "filter_list",
+          "classes": [
+            "hover:bg-[#271c53]",
+            "transition-colors",
+            "duration-200",
+            "p-2",
+            "rounded-full",
+            "active:scale-95",
+            "transition-transform"
+          ],
+          "icon": "filter_list",
+          "action": "click-action"
+        },
+        {
+          "label": "dark_mode",
+          "classes": [
+            "hover:bg-[#271c53]",
+            "transition-colors",
+            "duration-200",
+            "p-2",
+            "rounded-full",
+            "active:scale-95",
+            "transition-transform"
+          ],
+          "icon": "dark_mode",
+          "action": "click-action"
+        },
+        {
+          "label": "add\n            Ürün Ekle",
+          "classes": [
+            "bg-gradient-to-br",
+            "from-primary-dim",
+            "to-primary",
+            "text-on-primary",
+            "font-medium",
+            "py-3",
+            "px-8",
+            "rounded-full",
+            "shadow-[0px_10px_20px_rgba(0,0,0,0.2)]",
+            "hover:opacity-90",
+            "transition-opacity",
+            "flex",
+            "items-center",
+            "gap-2",
+            "active:scale-95"
+          ],
+          "icon": "add",
+          "action": "create"
+        },
+        {
+          "label": "list_alt\nTümü",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "bg-[#271c53]",
+            "text-[#6366F1]",
+            "rounded-2xl",
+            "p-3",
+            "active:scale-110",
+            "transition-all"
+          ],
+          "icon": "list_alt",
+          "action": "click-action"
+        },
+        {
+          "label": "shopping_cart\nMarket",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "hover:text-[#6366F1]",
+            "transition-colors"
+          ],
+          "icon": "shopping_cart",
+          "action": "click-action"
+        },
+        {
+          "label": "checkroom\nGiyim",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "hover:text-[#6366F1]",
+            "transition-colors"
+          ],
+          "icon": "checkroom",
+          "action": "click-action"
+        },
+        {
+          "label": "devices\nElektronik",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "hover:text-[#6366F1]",
+            "transition-colors"
+          ],
+          "icon": "devices",
+          "action": "click-action"
+        },
+        {
+          "label": "filter_list",
+          "classes": [],
+          "icon": "filter_list",
+          "action": "click-action"
+        },
+        {
+          "label": "dark_mode",
+          "classes": [],
+          "icon": "dark_mode",
+          "action": "click-action"
+        },
+        {
+          "label": "add",
+          "classes": [],
+          "icon": "add",
+          "action": "click-action"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "filter_list",
+        "dark_mode",
+        "shopping_basket",
+        "add",
+        "list_alt",
+        "shopping_cart",
+        "checkroom",
+        "devices"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-container": "#63054a",
+        "background": "#0f072e",
+        "primary-dim": "#6063ee",
+        "secondary-fixed-dim": "#ceb9ff",
+        "secondary-fixed": "#dac9ff",
+        "on-secondary-fixed": "#40009b",
+        "primary": "#a3a6ff",
+        "primary-fixed": "#9396ff",
+        "on-primary-container": "#0a0081",
+        "on-secondary-fixed-variant": "#5f28c8",
+        "error-dim": "#d73357",
+        "on-tertiary-fixed": "#3b002b",
+        "primary-container": "#9396ff",
+        "on-surface": "#e9e1ff",
+        "primary-fixed-dim": "#8387ff",
+        "inverse-primary": "#494bd7",
+        "inverse-surface": "#fdf8ff",
+        "tertiary-fixed-dim": "#ef81c4",
+        "inverse-on-surface": "#574f79",
+        "on-background": "#e9e1ff",
+        "secondary-container": "#5516be",
+        "on-tertiary": "#701455",
+        "on-primary-fixed": "#000000",
+        "error-container": "#a70138",
+        "tertiary-fixed": "#ff8ed2",
+        "tertiary": "#ffa5d9",
+        "on-surface-variant": "#aea5d4",
+        "outline-variant": "#4a426b",
+        "surface-container-high": "#211749",
+        "error": "#ff6e84",
+        "on-tertiary-fixed-variant": "#6e1354",
+        "secondary": "#ac8aff",
+        "on-primary": "#0f00a4",
+        "surface-tint": "#a3a6ff",
+        "outline": "#78709b",
+        "surface": "#0f072e",
+        "on-primary-fixed-variant": "#0e009d",
+        "surface-variant": "#271c53",
+        "tertiary-dim": "#ef81c4",
+        "surface-container-highest": "#271c53",
+        "secondary-dim": "#8455ef",
+        "on-secondary-container": "#d9c8ff",
+        "surface-bright": "#2e225d",
+        "surface-container": "#1b1140",
+        "tertiary-container": "#ff8ed2",
+        "surface-container-lowest": "#000000",
+        "on-error-container": "#ffb2b9",
+        "surface-container-low": "#140b36",
+        "surface-dim": "#0f072e",
+        "on-error": "#490013",
+        "on-secondary": "#280067",
+        "success": "#34d399",
+        "on-success": "#064e3b"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter"
+      ],
+      "layoutHints": {
+        "flexDirection": "col",
+        "gap": "4"
+      },
+      "tabBar": [
+        {
+          "label": "Tümü",
+          "icon": "list_alt",
+          "active": true
+        },
+        {
+          "label": "Market",
+          "icon": "shopping_cart",
+          "active": false
+        },
+        {
+          "label": "Giyim",
+          "icon": "checkroom",
+          "active": false
+        },
+        {
+          "label": "Elektronik",
+          "icon": "devices",
+          "active": false
+        }
+      ],
+      "title": "Boş Durum"
+    },
+    "e32ab388eeef4c81bb8f30862cde2ecf": {
+      "screenId": "e32ab388eeef4c81bb8f30862cde2ecf",
+      "materialSymbolsRequired": false,
+      "sections": [],
+      "buttons": [],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-container": "#63054a",
+        "background": "#0f072e",
+        "primary-dim": "#6063ee",
+        "secondary-fixed-dim": "#ceb9ff",
+        "secondary-fixed": "#dac9ff",
+        "on-secondary-fixed": "#40009b",
+        "primary": "#a3a6ff",
+        "primary-fixed": "#9396ff",
+        "on-primary-container": "#0a0081",
+        "on-secondary-fixed-variant": "#5f28c8",
+        "error-dim": "#d73357",
+        "on-tertiary-fixed": "#3b002b",
+        "primary-container": "#9396ff",
+        "on-surface": "#e9e1ff",
+        "primary-fixed-dim": "#8387ff",
+        "inverse-primary": "#494bd7",
+        "inverse-surface": "#fdf8ff",
+        "tertiary-fixed-dim": "#ef81c4",
+        "inverse-on-surface": "#574f79",
+        "on-background": "#e9e1ff",
+        "secondary-container": "#5516be",
+        "on-tertiary": "#701455",
+        "on-primary-fixed": "#000000",
+        "error-container": "#a70138",
+        "tertiary-fixed": "#ff8ed2",
+        "tertiary": "#ffa5d9",
+        "on-surface-variant": "#aea5d4",
+        "outline-variant": "#4a426b",
+        "surface-container-high": "#211749",
+        "error": "#ff6e84",
+        "on-tertiary-fixed-variant": "#6e1354",
+        "secondary": "#ac8aff",
+        "on-primary": "#0f00a4",
+        "surface-tint": "#a3a6ff",
+        "outline": "#78709b",
+        "surface": "#0f072e",
+        "on-primary-fixed-variant": "#0e009d",
+        "surface-variant": "#271c53",
+        "tertiary-dim": "#ef81c4",
+        "surface-container-highest": "#271c53",
+        "secondary-dim": "#8455ef",
+        "on-secondary-container": "#d9c8ff",
+        "surface-bright": "#2e225d",
+        "surface-container": "#1b1140",
+        "tertiary-container": "#ff8ed2",
+        "surface-container-lowest": "#000000",
+        "on-error-container": "#ffb2b9",
+        "surface-container-low": "#140b36",
+        "surface-dim": "#0f072e",
+        "on-error": "#490013",
+        "on-secondary": "#280067",
+        "success": "#34d399",
+        "on-success": "#064e3b"
+      },
+      "fonts": [],
+      "layoutHints": {},
+      "tabBar": [],
+      "title": "Sepet-65285 PRD"
+    },
+    "e61c565df05c48ae8cf9428ca4311e34": {
+      "screenId": "e61c565df05c48ae8cf9428ca4311e34",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "docked",
+            "full-width",
+            "top-0",
+            "bg-[#0f072e]",
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-6",
+            "py-4"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-grow",
+            "p-6",
+            "space-y-6",
+            "max-w-4xl",
+            "mx-auto",
+            "w-full",
+            "mb-24"
+          ],
+          "childCount": 23
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "bottom-0",
+            "w-full",
+            "z-50",
+            "flex",
+            "justify-around",
+            "items-center",
+            "px-4",
+            "pb-6",
+            "pt-2"
+          ],
+          "childCount": 0
+        }
+      ],
+      "buttons": [
+        {
+          "label": "filter_list",
+          "classes": [
+            "text-[#a5b4fc]/60",
+            "hover:bg-[#271c53]",
+            "transition-colors",
+            "duration-200",
+            "p-2",
+            "rounded-full",
+            "Active:",
+            "scale-95",
+            "transition-transform"
+          ],
+          "icon": "filter_list",
+          "action": "click-action"
+        },
+        {
+          "label": "dark_mode",
+          "classes": [
+            "text-[#a5b4fc]/60",
+            "hover:bg-[#271c53]",
+            "transition-colors",
+            "duration-200",
+            "p-2",
+            "rounded-full",
+            "Active:",
+            "scale-95",
+            "transition-transform"
+          ],
+          "icon": "dark_mode",
+          "action": "click-action"
+        },
+        {
+          "label": "edit",
+          "classes": [
+            "p-2",
+            "hover:bg-surface-container-high",
+            "rounded-full"
+          ],
+          "icon": "edit",
+          "action": "edit"
+        },
+        {
+          "label": "İptal",
+          "classes": [
+            "bg-surface-container-highest",
+            "text-primary",
+            "font-headline",
+            "font-bold",
+            "text-sm",
+            "px-5",
+            "py-2.5",
+            "rounded-md",
+            "hover:bg-surface-container-high",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action"
+        },
+        {
+          "label": "Kaydet",
+          "classes": [
+            "bg-gradient-to-br",
+            "from-primary-dim",
+            "to-primary",
+            "text-on-primary",
+            "font-headline",
+            "font-bold",
+            "text-sm",
+            "px-6",
+            "py-2.5",
+            "rounded-md",
+            "shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]",
+            "hover:opacity-90",
+            "transition-opacity"
+          ],
+          "icon": null,
+          "action": "form-submit"
+        },
+        {
+          "label": "edit",
+          "classes": [
+            "p-2",
+            "hover:bg-surface-container-high",
+            "rounded-full"
+          ],
+          "icon": "edit",
+          "action": "edit"
+        },
+        {
+          "label": "list_alt\nTümü",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "bg-[#271c53]",
+            "text-[#6366F1]",
+            "rounded-2xl",
+            "p-3",
+            "Active:",
+            "scale-110",
+            "transition-all",
+            "spring-300",
+            "group"
+          ],
+          "icon": "list_alt",
+          "action": "click-action"
+        },
+        {
+          "label": "shopping_cart\nMarket",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "hover:text-[#6366F1]",
+            "transition-colors",
+            "group"
+          ],
+          "icon": "shopping_cart",
+          "action": "click-action"
+        },
+        {
+          "label": "checkroom\nGiyim",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "hover:text-[#6366F1]",
+            "transition-colors",
+            "group"
+          ],
+          "icon": "checkroom",
+          "action": "click-action"
+        },
+        {
+          "label": "devices\nElektronik",
+          "classes": [
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "text-[#a5b4fc]/40",
+            "p-3",
+            "hover:text-[#6366F1]",
+            "transition-colors",
+            "group"
+          ],
+          "icon": "devices",
+          "action": "click-action"
+        },
+        {
+          "label": "filter_list",
+          "classes": [],
+          "icon": "filter_list",
+          "action": "click-action"
+        },
+        {
+          "label": "dark_mode",
+          "classes": [],
+          "icon": "dark_mode",
+          "action": "click-action"
+        },
+        {
+          "label": "edit",
+          "classes": [],
+          "icon": "edit",
+          "action": "click-action"
+        }
+      ],
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-lowest",
+            "text-on-surface",
+            "font-body",
+            "text-base",
+            "rounded-lg",
+            "p-3",
+            "border-none",
+            "focus:ring-2",
+            "focus:ring-secondary/40",
+            "focus:outline-none",
+            "transition-all"
+          ]
+        },
+        {
+          "type": "number",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-lowest",
+            "text-on-surface",
+            "font-body",
+            "text-base",
+            "rounded-lg",
+            "p-3",
+            "border-none",
+            "focus:ring-2",
+            "focus:ring-secondary/40",
+            "focus:outline-none",
+            "transition-all"
+          ]
+        },
+        {
+          "type": "select",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-lowest",
+            "text-on-surface",
+            "font-body",
+            "text-base",
+            "rounded-lg",
+            "p-3",
+            "border-none",
+            "focus:ring-2",
+            "focus:ring-secondary/40",
+            "focus:outline-none",
+            "transition-all",
+            "appearance-none"
+          ]
+        },
+        {
+          "type": "text",
+          "placeholder": "",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-surface-container-lowest",
+            "text-on-surface",
+            "font-body",
+            "text-base",
+            "rounded-lg",
+            "p-3",
+            "border-none",
+            "focus:ring-2",
+            "focus:ring-secondary/40",
+            "focus:outline-none",
+            "transition-all"
+          ]
+        }
+      ],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "filter_list",
+        "dark_mode",
+        "edit",
+        "edit_square",
+        "list_alt",
+        "shopping_cart",
+        "checkroom",
+        "devices"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary-container": "#63054a",
+        "background": "#0f072e",
+        "primary-dim": "#6063ee",
+        "secondary-fixed-dim": "#ceb9ff",
+        "secondary-fixed": "#dac9ff",
+        "on-secondary-fixed": "#40009b",
+        "primary": "#a3a6ff",
+        "primary-fixed": "#9396ff",
+        "on-primary-container": "#0a0081",
+        "on-secondary-fixed-variant": "#5f28c8",
+        "error-dim": "#d73357",
+        "on-tertiary-fixed": "#3b002b",
+        "primary-container": "#9396ff",
+        "on-surface": "#e9e1ff",
+        "primary-fixed-dim": "#8387ff",
+        "inverse-primary": "#494bd7",
+        "inverse-surface": "#fdf8ff",
+        "tertiary-fixed-dim": "#ef81c4",
+        "inverse-on-surface": "#574f79",
+        "on-background": "#e9e1ff",
+        "secondary-container": "#5516be",
+        "on-tertiary": "#701455",
+        "on-primary-fixed": "#000000",
+        "error-container": "#a70138",
+        "tertiary-fixed": "#ff8ed2",
+        "tertiary": "#ffa5d9",
+        "on-surface-variant": "#aea5d4",
+        "outline-variant": "#4a426b",
+        "surface-container-high": "#211749",
+        "error": "#ff6e84",
+        "on-tertiary-fixed-variant": "#6e1354",
+        "secondary": "#ac8aff",
+        "on-primary": "#0f00a4",
+        "surface-tint": "#a3a6ff",
+        "outline": "#78709b",
+        "surface": "#0f072e",
+        "on-primary-fixed-variant": "#0e009d",
+        "surface-variant": "#271c53",
+        "tertiary-dim": "#ef81c4",
+        "surface-container-highest": "#271c53",
+        "secondary-dim": "#8455ef",
+        "on-secondary-container": "#d9c8ff",
+        "surface-bright": "#2e225d",
+        "surface-container": "#1b1140",
+        "tertiary-container": "#ff8ed2",
+        "surface-container-lowest": "#000000",
+        "on-error-container": "#ffb2b9",
+        "surface-container-low": "#140b36",
+        "surface-dim": "#0f072e",
+        "on-error": "#490013",
+        "on-secondary": "#280067",
+        "success": "#34d399",
+        "on-success": "#064e3b"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Inter"
+      ],
+      "layoutHints": {
+        "flexDirection": "col"
+      },
+      "tabBar": [
+        {
+          "label": "Tümü",
+          "icon": "list_alt",
+          "active": true
+        },
+        {
+          "label": "Market",
+          "icon": "shopping_cart",
+          "active": false
+        },
+        {
+          "label": "Giyim",
+          "icon": "checkroom",
+          "active": false
+        },
+        {
+          "label": "Elektronik",
+          "icon": "devices",
+          "active": false
+        }
+      ],
+      "title": "Ürün Düzenleme Modu"
+    }
+  }
+}

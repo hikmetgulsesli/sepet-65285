@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sepet-65285 - Silme/Başarı Bildirimi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#63054a",
+                        "background": "#0f072e",
+                        "primary-dim": "#6063ee",
+                        "secondary-fixed-dim": "#ceb9ff",
+                        "secondary-fixed": "#dac9ff",
+                        "on-secondary-fixed": "#40009b",
+                        "primary": "#a3a6ff",
+                        "primary-fixed": "#9396ff",
+                        "on-primary-container": "#0a0081",
+                        "on-secondary-fixed-variant": "#5f28c8",
+                        "error-dim": "#d73357",
+                        "on-tertiary-fixed": "#3b002b",
+                        "primary-container": "#9396ff",
+                        "on-surface": "#e9e1ff",
+                        "primary-fixed-dim": "#8387ff",
+                        "inverse-primary": "#494bd7",
+                        "inverse-surface": "#fdf8ff",
+                        "tertiary-fixed-dim": "#ef81c4",
+                        "inverse-on-surface": "#574f79",
+                        "on-background": "#e9e1ff",
+                        "secondary-container": "#5516be",
+                        "on-tertiary": "#701455",
+                        "on-primary-fixed": "#000000",
+                        "error-container": "#a70138",
+                        "tertiary-fixed": "#ff8ed2",
+                        "tertiary": "#ffa5d9",
+                        "on-surface-variant": "#aea5d4",
+                        "outline-variant": "#4a426b",
+                        "surface-container-high": "#211749",
+                        "error": "#ff6e84",
+                        "on-tertiary-fixed-variant": "#6e1354",
+                        "secondary": "#ac8aff",
+                        "on-primary": "#0f00a4",
+                        "surface-tint": "#a3a6ff",
+                        "outline": "#78709b",
+                        "surface": "#0f072e",
+                        "on-primary-fixed-variant": "#0e009d",
+                        "surface-variant": "#271c53",
+                        "tertiary-dim": "#ef81c4",
+                        "surface-container-highest": "#271c53",
+                        "secondary-dim": "#8455ef",
+                        "on-secondary-container": "#d9c8ff",
+                        "surface-bright": "#2e225d",
+                        "surface-container": "#1b1140",
+                        "tertiary-container": "#ff8ed2",
+                        "surface-container-lowest": "#000000",
+                        "on-error-container": "#ffb2b9",
+                        "surface-container-low": "#140b36",
+                        "surface-dim": "#0f072e",
+                        "on-error": "#490013",
+                        "on-secondary": "#280067",
+                        "success": "#34d399",
+                        "on-success": "#064e3b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen relative overflow-hidden flex flex-col items-center justify-center">
+<!-- Background Canvas Context (To show it's floating) -->
+<div class="absolute inset-0 z-0 flex items-center justify-center opacity-30 pointer-events-none">
+<div class="w-full max-w-md p-6 space-y-4">
+<div class="h-16 w-full bg-surface-container-low rounded-lg"></div>
+<div class="h-32 w-full bg-surface-container-high rounded-lg"></div>
+<div class="h-16 w-full bg-surface-container-low rounded-lg"></div>
+</div>
+</div>
+<!-- Success Toast Notification (Top Right / Center Top for demo) -->
+<div class="absolute top-6 right-6 md:right-12 z-50 animate-fade-in-down">
+<div class="flex items-center gap-4 px-6 py-4 rounded-xl bg-surface-container-highest shadow-[0_20px_40px_rgba(0,0,0,0.4)] backdrop-blur-md bg-opacity-90 min-w-[300px]">
+<!-- Success Icon -->
+<div class="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-full bg-success/20">
+<span class="material-symbols-outlined text-success" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<!-- Message Content -->
+<div class="flex-grow">
+<p class="font-body text-base font-medium text-on-surface">Ürün başarıyla silindi.</p>
+</div>
+<!-- Close Action (Optional/Implied) -->
+<button aria-label="Close notification" class="flex-shrink-0 text-on-surface-variant hover:text-on-surface transition-colors p-1">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+</div>
+</body></html>

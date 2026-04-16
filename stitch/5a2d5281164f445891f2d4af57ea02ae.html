@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sepet-65285 - Hata Durumu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#63054a",
+                        "background": "#0f072e",
+                        "primary-dim": "#6063ee",
+                        "secondary-fixed-dim": "#ceb9ff",
+                        "secondary-fixed": "#dac9ff",
+                        "on-secondary-fixed": "#40009b",
+                        "primary": "#a3a6ff",
+                        "primary-fixed": "#9396ff",
+                        "on-primary-container": "#0a0081",
+                        "on-secondary-fixed-variant": "#5f28c8",
+                        "error-dim": "#d73357",
+                        "on-tertiary-fixed": "#3b002b",
+                        "primary-container": "#9396ff",
+                        "on-surface": "#e9e1ff",
+                        "primary-fixed-dim": "#8387ff",
+                        "inverse-primary": "#494bd7",
+                        "inverse-surface": "#fdf8ff",
+                        "tertiary-fixed-dim": "#ef81c4",
+                        "inverse-on-surface": "#574f79",
+                        "on-background": "#e9e1ff",
+                        "secondary-container": "#5516be",
+                        "on-tertiary": "#701455",
+                        "on-primary-fixed": "#000000",
+                        "error-container": "#a70138",
+                        "tertiary-fixed": "#ff8ed2",
+                        "tertiary": "#ffa5d9",
+                        "on-surface-variant": "#aea5d4",
+                        "outline-variant": "#4a426b",
+                        "surface-container-high": "#211749",
+                        "error": "#ff6e84",
+                        "on-tertiary-fixed-variant": "#6e1354",
+                        "secondary": "#ac8aff",
+                        "on-primary": "#0f00a4",
+                        "surface-tint": "#a3a6ff",
+                        "outline": "#78709b",
+                        "surface": "#0f072e",
+                        "on-primary-fixed-variant": "#0e009d",
+                        "surface-variant": "#271c53",
+                        "tertiary-dim": "#ef81c4",
+                        "surface-container-highest": "#271c53",
+                        "secondary-dim": "#8455ef",
+                        "on-secondary-container": "#d9c8ff",
+                        "surface-bright": "#2e225d",
+                        "surface-container": "#1b1140",
+                        "tertiary-container": "#ff8ed2",
+                        "surface-container-lowest": "#000000",
+                        "on-error-container": "#ffb2b9",
+                        "surface-container-low": "#140b36",
+                        "surface-dim": "#0f072e",
+                        "on-error": "#490013",
+                        "on-secondary": "#280067"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Background Ethereal Glows -->
+<div class="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-primary/20 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-secondary/20 rounded-full blur-[120px] pointer-events-none"></div>
+<!-- Error Modal/Card -->
+<main class="w-full max-w-md px-6 z-10">
+<div class="bg-surface-container-high/80 backdrop-blur-xl rounded-2xl p-8 flex flex-col items-center text-center shadow-[0px_20px_40px_rgba(0,0,0,0.4)] border border-outline-variant/15">
+<!-- Error Icon container with gradient -->
+<div class="w-24 h-24 rounded-full bg-gradient-to-br from-error-dim/20 to-error/20 flex items-center justify-center mb-6 relative">
+<div class="absolute inset-0 rounded-full border-2 border-error/30 animate-pulse"></div>
+<span class="material-symbols-outlined text-5xl text-error" style="font-variation-settings: 'FILL' 1;">
+                    error
+                </span>
+</div>
+<!-- Error Content -->
+<h1 class="font-headline font-bold text-2xl tracking-tight text-on-surface mb-3">
+                Bir hata oluştu
+            </h1>
+<p class="font-body text-base text-on-surface-variant leading-relaxed mb-8">
+                Verilere şu an ulaşılamıyor. Lütfen bağlantınızı kontrol edip tekrar deneyin.
+            </p>
+<!-- Action Button -->
+<button class="w-full group relative overflow-hidden rounded-lg bg-gradient-to-br from-primary-dim to-primary px-6 py-4 transition-all hover:scale-[1.02] active:scale-[0.98]">
+<div class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute top-0 left-0 w-full h-px bg-white/20"></div>
+<div class="flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-on-primary text-xl">
+                        refresh
+                    </span>
+<span class="font-headline font-semibold text-on-primary text-base">
+                        Tekrar Dene
+                    </span>
+</div>
+</button>
+<!-- Optional Secondary Action -->
+<button class="mt-4 px-6 py-3 rounded-lg text-primary font-medium hover:bg-surface-container-highest transition-colors">
+                Ana Sayfaya Dön
+            </button>
+</div>
+</main>
+</body></html>

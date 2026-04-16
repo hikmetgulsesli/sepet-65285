@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sepet-65285 - Ürün Düzenleme Modu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#63054a",
+                        "background": "#0f072e",
+                        "primary-dim": "#6063ee",
+                        "secondary-fixed-dim": "#ceb9ff",
+                        "secondary-fixed": "#dac9ff",
+                        "on-secondary-fixed": "#40009b",
+                        "primary": "#a3a6ff",
+                        "primary-fixed": "#9396ff",
+                        "on-primary-container": "#0a0081",
+                        "on-secondary-fixed-variant": "#5f28c8",
+                        "error-dim": "#d73357",
+                        "on-tertiary-fixed": "#3b002b",
+                        "primary-container": "#9396ff",
+                        "on-surface": "#e9e1ff",
+                        "primary-fixed-dim": "#8387ff",
+                        "inverse-primary": "#494bd7",
+                        "inverse-surface": "#fdf8ff",
+                        "tertiary-fixed-dim": "#ef81c4",
+                        "inverse-on-surface": "#574f79",
+                        "on-background": "#e9e1ff",
+                        "secondary-container": "#5516be",
+                        "on-tertiary": "#701455",
+                        "on-primary-fixed": "#000000",
+                        "error-container": "#a70138",
+                        "tertiary-fixed": "#ff8ed2",
+                        "tertiary": "#ffa5d9",
+                        "on-surface-variant": "#aea5d4",
+                        "outline-variant": "#4a426b",
+                        "surface-container-high": "#211749",
+                        "error": "#ff6e84",
+                        "on-tertiary-fixed-variant": "#6e1354",
+                        "secondary": "#ac8aff",
+                        "on-primary": "#0f00a4",
+                        "surface-tint": "#a3a6ff",
+                        "outline": "#78709b",
+                        "surface": "#0f072e",
+                        "on-primary-fixed-variant": "#0e009d",
+                        "surface-variant": "#271c53",
+                        "tertiary-dim": "#ef81c4",
+                        "surface-container-highest": "#271c53",
+                        "secondary-dim": "#8455ef",
+                        "on-secondary-container": "#d9c8ff",
+                        "surface-bright": "#2e225d",
+                        "surface-container": "#1b1140",
+                        "tertiary-container": "#ff8ed2",
+                        "surface-container-lowest": "#000000",
+                        "on-error-container": "#ffb2b9",
+                        "surface-container-low": "#140b36",
+                        "surface-dim": "#0f072e",
+                        "on-error": "#490013",
+                        "on-secondary": "#280067"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 bg-[#0f072e] flex justify-between items-center w-full px-6 py-4 sticky top-0 z-50 bg-opacity-80 backdrop-blur-md bg-[#140b36] flat no shadows">
+<div class="text-[#6366F1] font-['Inter'] font-bold text-lg tracking-tight text-2xl bg-clip-text text-transparent bg-gradient-to-br from-[#6366F1] to-[#a5b4fc]">
+            Sepet-65285
+        </div>
+<div class="flex items-center space-x-4">
+<button aria-label="filter_list" class="text-[#a5b4fc]/60 hover:bg-[#271c53] transition-colors duration-200 p-2 rounded-full Active: scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+</button>
+<button aria-label="dark_mode" class="text-[#a5b4fc]/60 hover:bg-[#271c53] transition-colors duration-200 p-2 rounded-full Active: scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow p-6 space-y-6 max-w-4xl mx-auto w-full mb-24">
+<!-- Section Header -->
+<div class="mb-8 ml-6 mr-4">
+<h1 class="font-headline font-bold text-3xl tracking-tight text-on-surface">Market Listesi</h1>
+<p class="font-body text-base text-on-surface-variant mt-2 leading-relaxed">Pazar sabahı alışverişi için gerekli malzemeler.</p>
+</div>
+<!-- List Container -->
+<div class="space-y-4">
+<!-- Normal Item 1 -->
+<div class="bg-surface-container-highest p-4 rounded-xl flex items-center justify-between group cursor-pointer transition-colors duration-300">
+<div class="flex items-center space-x-4">
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center bg-transparent group-hover:border-primary transition-colors"></div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Organik Süt</h3>
+<p class="font-label text-sm text-on-surface-variant mt-1">1 Litre - Günlük</p>
+</div>
+</div>
+<div class="text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 hover:bg-surface-container-high rounded-full"><span class="material-symbols-outlined" data-icon="edit">edit</span></button>
+</div>
+</div>
+<!-- Editing Item (The focus of the prompt) -->
+<div class="bg-surface-container-high p-5 rounded-2xl shadow-[0px_20px_40px_rgba(0,0,0,0.4)] relative overflow-hidden">
+<!-- Subtle inner glow effect for editing state -->
+<div class="absolute inset-0 bg-gradient-to-br from-primary-dim/10 to-transparent pointer-events-none"></div>
+<div class="relative z-10 flex flex-col space-y-4">
+<div class="flex items-center space-x-4 mb-2">
+<span class="material-symbols-outlined text-primary" data-icon="edit_square">edit_square</span>
+<h3 class="font-headline font-bold text-xl text-primary">Ürünü Düzenle</h3>
+</div>
+<!-- Input Fields -->
+<div class="space-y-4">
+<div>
+<label class="block font-label text-xs text-on-surface-variant mb-1">Ürün Adı</label>
+<input class="w-full bg-surface-container-lowest text-on-surface font-body text-base rounded-lg p-3 border-none focus:ring-2 focus:ring-secondary/40 focus:outline-none transition-all" type="text" value="Tam Buğday Ekmeği"/>
+</div>
+<div class="flex space-x-4">
+<div class="flex-1">
+<label class="block font-label text-xs text-on-surface-variant mb-1">Miktar</label>
+<input class="w-full bg-surface-container-lowest text-on-surface font-body text-base rounded-lg p-3 border-none focus:ring-2 focus:ring-secondary/40 focus:outline-none transition-all" type="number" value="2"/>
+</div>
+<div class="flex-1">
+<label class="block font-label text-xs text-on-surface-variant mb-1">Birim</label>
+<select class="w-full bg-surface-container-lowest text-on-surface font-body text-base rounded-lg p-3 border-none focus:ring-2 focus:ring-secondary/40 focus:outline-none transition-all appearance-none">
+<option>Adet</option>
+<option>Kg</option>
+<option>Litre</option>
+<option>Paket</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block font-label text-xs text-on-surface-variant mb-1">Not (İsteğe Bağlı)</label>
+<input class="w-full bg-surface-container-lowest text-on-surface font-body text-base rounded-lg p-3 border-none focus:ring-2 focus:ring-secondary/40 focus:outline-none transition-all" type="text" value="Dilimlenmiş olsun"/>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex justify-end space-x-3 pt-2">
+<button class="bg-surface-container-highest text-primary font-headline font-bold text-sm px-5 py-2.5 rounded-md hover:bg-surface-container-high transition-colors">İptal</button>
+<button class="bg-gradient-to-br from-primary-dim to-primary text-on-primary font-headline font-bold text-sm px-6 py-2.5 rounded-md shadow-[inset_0_1px_0_rgba(255,255,255,0.1)] hover:opacity-90 transition-opacity">Kaydet</button>
+</div>
+</div>
+</div>
+<!-- Normal Item 3 -->
+<div class="bg-surface-container-highest p-4 rounded-xl flex items-center justify-between group cursor-pointer transition-colors duration-300">
+<div class="flex items-center space-x-4">
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center bg-transparent group-hover:border-primary transition-colors"></div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Yumurta</h3>
+<p class="font-label text-sm text-on-surface-variant mt-1">15'li Paket - Serbest Gezen</p>
+</div>
+</div>
+<div class="text-on-surface-variant opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 hover:bg-surface-container-high rounded-full"><span class="material-symbols-outlined" data-icon="edit">edit</span></button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 backdrop-blur-xl bg-[#0f072e]/90 docked full-width bottom-0 rounded-t-3xl no-line tonal-shift shadow-[0_-10px_40px_rgba(0,0,0,0.4)] md:hidden">
+<button class="flex flex-col items-center justify-center bg-[#271c53] text-[#6366F1] rounded-2xl p-3 Active: scale-110 transition-all spring-300 group">
+<span class="material-symbols-outlined" data-icon="list_alt" data-weight="fill" style="font-variation-settings: 'FILL' 1;">list_alt</span>
+<span class="font-['Inter'] text-[10px] font-medium mt-1">Tümü</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#a5b4fc]/40 p-3 hover:text-[#6366F1] transition-colors group">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-['Inter'] text-[10px] font-medium mt-1">Market</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#a5b4fc]/40 p-3 hover:text-[#6366F1] transition-colors group">
+<span class="material-symbols-outlined" data-icon="checkroom">checkroom</span>
+<span class="font-['Inter'] text-[10px] font-medium mt-1">Giyim</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#a5b4fc]/40 p-3 hover:text-[#6366F1] transition-colors group">
+<span class="material-symbols-outlined" data-icon="devices">devices</span>
+<span class="font-['Inter'] text-[10px] font-medium mt-1">Elektronik</span>
+</button>
+</nav>
+</body></html>

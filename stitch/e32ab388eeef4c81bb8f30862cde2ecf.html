@@ -1,0 +1,30 @@
+# Ürün Gereksinimleri Dokümanı — Sepet-65285
+
+## 1. Genel Bakış
+Sepet-65285, kullanıcıların alışveriş listesi oluşturup yönetebildiği, Türkçe arayüzlü, tek sayfalık bir web uygulamasıdır. Kullanıcılar ürün ekleyebilir, silebilir, düzenleyebilir; miktar ve kategori belirleyebilir; tamamlandı işaretleyebilir ve toplam tutarı görebilir. Veriler tarayıcıda localStorage ile kalıcıdır. Koyu/açık tema desteği mevcuttur.
+
+## 2. Hedefler
+- Ürün ekleme (ad, miktar, fiyat, kategori).
+- Düzenleme ve silme.
+- Kategori atama (market, giyim, elektronik).
+- Tamamlandı işaretleme (görsel ayrıştırma).
+- Anlık toplam tutar hesaplama (tamamlanmamışlar için).
+- localStorage kalıcılığı.
+- Koyu/Açık tema.
+- Responsive tasarım.
+
+## 6. UI/UX Gereksinimler
+### 6.1 Design System
+- Aesthetic: Playful / Minimal
+- Primary Color: #6366F1 (indigo)
+- Secondary Color: #8B5CF6 (purple)
+- Typography: Inter
+- Icon Library: Lucide React
+
+## 10. Ekranlar
+1. Ana Sayfa (Alışveriş Listesi): Ürün listesi, toplam tutar, filtre, tema toggle.
+2. Boş Durum: Hiç ürün yokken gösterilen rehber ekranı.
+3. Ürün Düzenleme Modu: Satır içi form ile düzenleme.
+4. Silme Onay Durumu: Ürün silindikten sonra kısa başarı toast.
+5. Tamamlanmış Öğeler Görünümü: Tamamlanan ögelerin ayrı section olarak gösterimi.
+6. Hata Durumu: localStorage erişim hatası veya veri bozukluğu.

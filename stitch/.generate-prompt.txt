@@ -1,0 +1,198 @@
+# Ürün Gereksinimleri Dokümanı — Sepet-65285
+
+## 1. Genel Bakış
+
+Sepet-65285, kullanıcıların alışveriş listesi oluşturup yönetebildiği, Türkçe arayüzlü, tek sayfalık bir web uygulamasıdır. Kullanıcılar ürün ekleyebilir, silebilir, düzenleyebilir; miktar ve kategori belirleyebilir; tamamlandı işaretleyebilir ve toplam tutarı görebilir. Veriler tarayıcıda localStorage ile kalıcıdır. Koyu/açık tema desteği mevcuttur.
+
+Hedef kitle: Günlük alışveriş ihtiyaçlarını mobil veya masaüstü tarayıcıdan yönetmek isteyen Türkçe konuşan kullanıcılar.
+
+## 2. Hedefler
+
+2.1 Kullanıcılar ürün adı, miktar, birim fiyat ve kategori ile liste ögesi ekleyebilir.
+2.2 Her listedeki öge düzenlenebilir veya silinebilir.
+2.3 Ürünler market, giyim, elektronik kategorilerinden birine atanır.
+2.4 Tamamlandı işareti ile ögeler görsel olarak ayrıştırılır.
+2.5 Toplam tutar (fiyat × miktar) anlık hesaplanır ve gösterilir.
+2.6 Tüm veriler localStorage ile tarayıcıda kalıcıdır, sayfa yenilendiğinde korunur.
+2.7 Koyu ve açık tema arasında geçiş yapılabilir.
+2.8 Responsive tasarım ile mobil 320px'ten masaüstü 1920px'e kadar desteklenir.
+
+## 3. Tech Stack Detayı
+
+Framework: React 18
+Build Tool: Vite 5
+Styling: Tailwind CSS 3
+State Yönetimi: useState + useReducer (yerleşik React state)
+Storage: localStorage (tarayıcı kalıcılığı)
+Routing: React Router yok (tek sayfa, SPA)
+TypeScript: Evet
+Icons: Lucide React
+Fonts: Inter (Google Fonts)
+
+## 4. Fonksiyonel Gereksinimler
+
+### 4.1 Ürün Ekleme
+- Zorunlu alanlar: Ürün adı (string, min 1 karakter), Miktar (number, min 1), Birim fiyat (number, min 0), Kategori (enum: market|giyim|elektronik)
+- Ürün eklendiğinde liste güncellenir, input alanları sıfırlanır.
+- Başarı mesajı: "Ürün sepete eklendi."
+- Hata: "Lütfen tüm zorunlu alanları doldurun."
+
+### 4.2 Ürün Düzenleme
+- Düzenle butonu tıklandığında satır, form moduna geçer.
+- Kaydet: "Değişiklikler kaydedildi."
+- İptal: Form kapatılır, değişiklikler atılır.
+
+### 4.3 Ürün Silme
+- Sil butonu tıklandığında onay gerektirmez (geri alınamaz mesajı ile).
+- Başarı mesajı: "Ürün silindi."
+- Boş listede sil butonu pasiftir.
+
+### 4.4 Tamamlandı İşaretleme
+- Checkbox ile tamamlandı/tamamlanmadı toggle.
+- Tamamlanan ögeler metin üstü çizili ve soluk renk ile gösterilir.
+- Tamamlanan ögeler toplam tutara dahil DEĞİL.
+
+### 4.5 Toplam Tutar
+- Sadece tamamlanmamış ögeler için hesaplanır.
+- Formül: Σ(fiyat × miktar) for each uncompleted item.
+- Format: Türk Lirası (₺), iki ondalık basamak.
+
+### 4.6 Kategori Filtreleme
+- Dropdown ile filtre: Tümü, Market, Giyim, Elektronik.
+- Default: Tümü.
+- Aktif filtrede sayı belirtilir: "Market (3)"
+
+### 4.7 Tema Değiştirme
+- Açık tema: #FFFFFF arka plan, #1F2937 metin.
+- Koyu tema: #111827 arka plan, #F9FAFB metin.
+- Toggle butonu header'da güneş/ay ikonu ile.
+- Tercih localStorage'da "theme" anahtarı ile saklanır.
+
+## 5. Veri Modeli
+
+### Ürün (Product)
+```typescript
+interface Product {
+  id: string;           // UUID v4
+  name: string;         // min 1 char
+  quantity: number;     // min 1
+  price: number;         // min 0 (TL)
+  category: 'market' | 'giyim' | 'elektronik';
+  completed: boolean;
+  createdAt: number;    // Unix timestamp (ms)
+  updatedAt: number;    // Unix timestamp (ms)
+}
+```
+
+### localStorage Schema
+- Key: "sepet-65285-products"
+- Value: JSON array of Product objects
+- Theme key: "sepet-65285-theme" → "light" | "dark"
+
+## 6. UI/UX Gereksinimler
+
+### 6.1 Design System
+- **Aesthetic:** Playful / Minimal — temiz, hafif yuvarlak köşeler, samimi görünüm
+- **Renk Paleti:**
+  - Primary: #6366F1 (indigo)
+  - Primary Hover: #4F46E5
+  - Secondary: #8B5CF6 (purple)
+  - Background Light: #FFFFFF
+  - Background Dark: #111827
+  - Surface Light: #F3F4F6
+  - Surface Dark: #1F2937
+  - Text Light: #1F2937
+  - Text Dark: #F9FAFB
+  - Border Light: #E5E7EB
+  - Border Dark: #374151
+  - Success: #10B981
+  - Error: #EF4444
+  - Warning: #F59E0B
+- **Tipografi:**
+  - Heading: Inter Bold (700)
+  - Body: Inter Regular (400)
+- **Icon Library:** Lucide React
+
+### 6.2 Spacing & Components
+- Spacing scale: 4 / 8 / 12 / 16 / 24 / 32 / 48 px
+- Border radius: 6px (small), 8px (medium), 12px (large/card)
+- Shadow: sm: 0 1px 2px rgba(0,0,0,0.05), md: 0 4px 6px rgba(0,0,0,0.1)
+- Buton: rounded-lg, px-4 py-2, min-height 40px
+- Kart: bg-white dark:bg-gray-800, border rounded-xl, shadow-md
+
+## 7. Non-Functional Requirements
+
+### 7.1 Performans
+- İlk yükleme < 1.5 saniye (Vite prod bundle)
+- localStorage okuma/yazma < 50ms
+- Bundle size hedefi: < 150KB gzipped
+
+### 7.2 Erişilebilirlik (WCAG 2.1 AA)
+- Tüm interactive elementlerde focus state görünür
+- ARIA labels: form inputları, butonlar, checkboxes
+- Kontrast oranı >= 4.5:1 tüm metinlerde
+- Klavye navigasyonu: Tab, Enter, Escape
+- Touch hedefleri >= 44×44 px
+
+### 7.3 Tarayıcı Desteği
+- Chrome 90+, Firefox 88+, Safari 14+, Edge 90+
+- iOS Safari 14+, Android Chrome 90+
+- Responsive: mobile 320px → desktop 1920px+
+
+## 8. Proje Yapısı
+
+```
+src/
+├── components/
+│   ├── Header.tsx
+│   ├── ProductForm.tsx
+│   ├── ProductList.tsx
+│   ├── ProductItem.tsx
+│   ├── CategoryFilter.tsx
+│   ├── TotalAmount.tsx
+│   └── ThemeToggle.tsx
+├── hooks/
+│   ├── useProducts.ts
+│   └── useTheme.ts
+├── utils/
+│   └── storage.ts
+├── types/
+│   └── index.ts
+├── App.tsx
+└── main.tsx
+```
+
+## 9. Window State
+
+```javascript
+window.app = {
+  state: 'idle', // idle | loading | error
+  productCount: 0,
+  completedCount: 0,
+  totalAmount: 0,
+  activeFilter: 'all',
+  theme: 'light' | 'dark'
+}
+```
+
+## 10. Ekranlar
+
+| # | Ekran Adı | Tür | Açıklama |
+|---|-----------|-----|----------|
+| 1 | Ana Sayfa (Alışveriş Listesi) | main | Ürün listesi, toplam tutar, filtre, tema toggle |
+| 2 | Boş Durum | empty | Hiç ürün yokken gösterilen rehber ekranı |
+| 3 | Ürün Düzenleme Modu | modal-inline | Satır içi form ile düzenleme |
+| 4 | Silme Onay Durumu | feedback | Ürün silindikten sonra kısa başarı toast |
+| 5 | Tamamlanmış Öğeler Görünümü | filter | Tamamlanan ögelerin ayrı section olarak gösterimi |
+| 6 | Hata Durumu | error | localStorage erişim hatası veya veri bozukluğu |
+
+Generate a SEPARATE screen design for EVERY page, view, modal, dialog, tab panel, and settings screen described in this PRD. Do NOT skip ANY screen — even if it seems minor.
+
+MANDATORY SCREENS:
+- If the PRD mentions "settings" or "ayarlar" → generate a Settings screen
+- If the PRD mentions tabs or bottom navigation → generate EACH tab view as a separate screen
+- If the PRD mentions modals (statistics, help, share, confirmation) → generate each as a separate screen
+- If the PRD mentions error states, empty states, loading states → generate those too
+- Generate at least as many screens as there are distinct views/pages/modals in the PRD
+
+All visible text must be in Turkish. Use a dark, modern theme.
